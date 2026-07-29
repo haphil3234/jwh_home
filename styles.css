@@ -92,8 +92,7 @@ strong { font-weight: 600; color: var(--ink); }
 .portrait-ring img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: var(--ink-2); animation: spin 18s linear infinite reverse; }
 .portrait-ring::before { content: ""; position: absolute; inset: -16px; border-radius: 50%; border: 1px dashed rgba(56,199,214,0.35); animation: spin 40s linear infinite; }
 .portrait-ring::after { content: ""; position: absolute; width: 12px; height: 12px; border-radius: 50%; background: var(--cyan); top: -22px; left: calc(50% - 6px); box-shadow: 0 0 12px 2px rgba(56,199,214,.7); }
-.hero-portrait figcaption { margin-top: 1.6rem; font-family: var(--f-display); font-weight: 700; font-size: 1.16rem; color: var(--paper); }
-.hero-portrait figcaption span { display: block; font-family: var(--f-mono); font-size: .64rem; letter-spacing: .22em; color: var(--cyan); margin-top: .35rem; }
+.hero-name-en { font-family: var(--f-mono); font-size: .82rem; letter-spacing: .28em; color: var(--cyan); margin: 1.1rem 0 0; }
 
 /* ===================== SECTIONS ===================== */
 .section { padding: clamp(3.4rem, 9vh, 6.4rem) 0; }
